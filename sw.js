@@ -1,4 +1,4 @@
-const CACHE_NAME = 'murattal-tajweed-v2';
+const CACHE_NAME = 'murattal-tajweed-v3';
 const APP_SHELL = [
   './',
   './index.html',
