@@ -1,0 +1,8 @@
+{
+  "appId": "com.murattal.tajweed",
+  "appName": "مُرتّل التجويد",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}
